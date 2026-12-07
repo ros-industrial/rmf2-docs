@@ -39,7 +39,7 @@
     "name": "res_mapf",
     "url": "https://github.com/ros-industrial/res_mapf.git",
     "type": "git",
-    "version": "0.1.0",
+    "version": "main",
     "docs": [
       {
         "type": "griffe",
@@ -58,7 +58,7 @@
     "name": "rmf2_task_orchestrator",
     "url": "https://github.com/ros-industrial/rmf2_task_orchestrator.git",
     "type": "git",
-    "version": "v0.1.0",
+    "version": "main",
     "docs": [
       {
         "type": "rustdoc",
