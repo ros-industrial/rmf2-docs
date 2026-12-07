@@ -12,8 +12,7 @@
       },
       {
         "type": "griffe",
-        "projectDir": "vda5050_core",
-        "srcPaths": ["python/vda5050_core"],
+        "index": "https://pypi.org/simple",
         "outDir": "./docs/references/vda5050_core/python"
       }
     ]
@@ -31,8 +30,7 @@
       },
       {
         "type": "griffe",
-        "projectDir": "rmf2_scheduler",
-        "srcPaths": ["python/rmf2_scheduler"],
+        "index": "https://pypi.org/simple",
         "outDir": "./docs/references/rmf2_scheduler/python"
       }
     ]
